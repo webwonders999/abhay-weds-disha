@@ -8,8 +8,8 @@
 <title>Abhay weds Disha</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="media/poster.webp">
-<link rel="preload" as="image" href="media/hero.webp">
+<link rel="preload" as="image" href="poster.webp">
+<link rel="preload" as="image" href="hero.webp">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 /* VOICE: tender, regal, celebratory — one hand-painted palace invitation, read top to bottom
@@ -239,14 +239,14 @@ footer p{color:var(--soft)}
 
 <div id="gate">
   <div class="stage" id="stage">
-    <img src="media/poster.webp" alt="A sealed invitation envelope with an AD wax seal">
-    <video id="vid" src="media/opening.mp4" playsinline muted preload="auto"></video>
+    <img src="poster.webp" alt="A sealed invitation envelope with an AD wax seal">
+    <video id="vid" src="opening.mp4" playsinline muted preload="auto"></video>
   </div>
   <button id="seal" aria-label="Tap the seal to open the invitation"><span class="ring"></span><span class="ring"></span></button>
   <button id="skip" type="button">Skip</button>
   <p class="hint">Tap the seal to open</p>
 </div>
-<audio id="song" src="media/song.mp3" loop preload="auto"></audio>
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
 
 <canvas id="petals" hidden></canvas>
 <canvas id="fw"></canvas>
@@ -261,18 +261,18 @@ footer p{color:var(--soft)}
 
 <main>
   <section id="home">
-    <img src="media/hero.webp" alt="Shree Ganeshay Namah. Together with their families, Mr. Suresh and Mrunalini Dalal cordially invite you to the wedding of their son Abhay with Disha, daughter of Mr. Rajesh and Mrs. Pinki Jariwala.">
+    <img src="hero.webp" alt="Shree Ganeshay Namah. Together with their families, Mr. Suresh and Mrunalini Dalal cordially invite you to the wedding of their son Abhay with Disha, daughter of Mr. Rajesh and Mrs. Pinki Jariwala.">
     <div class="glints" aria-hidden="true"><i style="left:30%;top:37%;animation-delay:.2s"></i><i style="left:71%;top:42%;animation-delay:1.1s"></i><i style="left:37%;top:56%;animation-delay:2s"></i><i style="left:64%;top:61%;animation-delay:.7s"></i><i style="left:50%;top:18%;animation-delay:1.6s"></i><i style="left:22%;top:80%;animation-delay:2.6s"></i><i style="left:80%;top:76%;animation-delay:.4s"></i></div>
     <p class="scrollcue">Scroll</p>
   </section>
 
   <div class="chain">
     <section class="film" id="story" aria-label="Abhay offering Disha a bouquet">
-      <video class="fv" data-src="media/story1.mp4" poster="media/story1-poster.webp" muted playsinline preload="none"></video>
+      <video class="fv" data-src="story1.mp4" poster="story1-poster.webp" muted playsinline preload="none"></video>
       <div class="words w1 up"><p class="script">Two hearts</p><p class="wl">one beautiful forever</p></div>
     </section>
     <section class="film" id="ev-haldi" aria-label="Haldi Hues, Sunday 24 January 2027, 9:00 AM onwards, followed by lunch at 12:00 PM, dress code pastel shades with hints of gota">
-      <img src="media/haldi.webp" alt="" decoding="async">
+      <img src="haldi.webp" alt="" decoding="async">
       <div class="fx shower" aria-hidden="true"></div>
       <a class="venue v-light up" href="https://www.google.com/maps/search/?api=1&amp;query=Bai+Dayakor+Hindu+Aarogya+Bhavan+Karimabad+Sultanabad+Dumas+Surat" target="_blank" rel="noopener" aria-label="Venue: Bai Dayakor Hindu Aarogya Bhavan, Karimabad, Sultanabad, Dumus, Surat. Open in Google Maps">
         <span class="vh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><em>Venue</em></span>
@@ -282,7 +282,7 @@ footer p{color:var(--soft)}
       </a>
     </section>
     <section class="film" id="ev-mosaliya" aria-label="Jashn-e-Mosaliya, Sunday 24 January 2027, 6:30 PM onwards, followed by dinner at 8 PM, attire Indowestern">
-      <video class="fv" data-src="media/mosaliya.mp4" poster="media/mosaliya-poster.webp" muted playsinline preload="none"></video>
+      <video class="fv" data-src="mosaliya.mp4" poster="mosaliya-poster.webp" muted playsinline preload="none"></video>
       <a class="venue v-dark up" href="https://www.google.com/maps/search/?api=1&amp;query=Bai+Dayakor+Hindu+Aarogya+Bhavan+Karimabad+Sultanabad+Dumas+Surat" target="_blank" rel="noopener" aria-label="Venue: Bai Dayakor Hindu Aarogya Bhavan, Karimabad, Sultanabad, Dumus, Surat. Open in Google Maps">
         <span class="vh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><em>Venue</em></span>
         <span class="va">Bai Dayakor Hindu Aarogya Bhavan</span>
@@ -291,19 +291,19 @@ footer p{color:var(--soft)}
       </a>
     </section>
     <section class="film" id="story2" aria-label="Abhay photographing Disha">
-      <video class="fv" data-src="media/story2.mp4" poster="media/story2-poster.webp" muted playsinline preload="none"></video>
+      <video class="fv" data-src="story2.mp4" poster="story2-poster.webp" muted playsinline preload="none"></video>
       <div class="words up" style="top:19%"><p class="script">Every moment</p><p class="wl">a memory to cherish</p></div>
     </section>
     <section class="film" id="ev-grahshanti" aria-label="Grah Shanti, Monday 25 January 2027, 9:30 AM onwards, at our residence, Althan, Surat">
-      <img src="media/grahshanti.webp" alt="" decoding="async">
-      <img class="bell" src="media/bell.webp" alt="" aria-hidden="true">
+      <img src="grahshanti.webp" alt="" decoding="async">
+      <img class="bell" src="bell.webp" alt="" aria-hidden="true">
       <i class="glow" style="left:49.4%;top:83.4%"></i><i class="glow" style="left:54.2%;top:89.1%"></i><i class="glow" style="left:2.4%;top:64.4%"></i><i class="glow" style="left:15.4%;top:64.4%"></i>
     </section>
     <section class="film" id="ev-barat" aria-label="Barat and Shubh Vivah, Tuesday 26 January 2027, Barat Prasthan 4:30 PM from Vacanza House, wedding at Keshiba Farm, Bhimrad, Surat">
-      <video class="fv" data-src="media/barat.mp4" poster="media/barat-poster.webp" muted playsinline preload="none"></video>
+      <video class="fv" data-src="barat.mp4" poster="barat-poster.webp" muted playsinline preload="none"></video>
     </section>
     <section class="film" id="countdown" aria-label="Countdown to the celebrations">
-      <video class="fv" data-src="media/story3.mp4" poster="media/story3-poster.webp" muted playsinline preload="none"></video>
+      <video class="fv" data-src="story3.mp4" poster="story3-poster.webp" muted playsinline preload="none"></video>
       <div class="cd up">
         <p class="cdt">Counting down to the celebrations</p>
         <div class="count">
@@ -315,7 +315,7 @@ footer p{color:var(--soft)}
       </div>
     </section>
     <section class="film" aria-label="Welcome to our wedding">
-      <img src="media/welcome.webp" alt="" decoding="async">
+      <img src="welcome.webp" alt="" decoding="async">
     </section>
   </div>
   <div class="frame">
