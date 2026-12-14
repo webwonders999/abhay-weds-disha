@@ -43,6 +43,8 @@ button,input,textarea{font:inherit;color:inherit}
 #gate.tapped .hint{opacity:0}
 #skip{position:absolute;right:calc(50% - var(--col)/2 + 14px);top:14px;z-index:4;background:#fbf3e6cc;border:1px solid var(--gold2);color:var(--maroon);border-radius:30px;padding:6px 18px;min-height:40px;font-size:16px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .6s 1.5s}
 #gate.playing #skip{opacity:1;pointer-events:auto}
+#gcue{position:absolute;top:87%;border:1.5px solid #c9a050;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .6s ease;z-index:5;font-family:inherit}
+#gate.cue #gcue{opacity:1;pointer-events:auto}
 @keyframes pulse{0%{transform:scale(.9);opacity:.9}100%{transform:scale(1.35);opacity:0}}
 @keyframes tapring{0%{transform:scale(.8);opacity:1;border-width:4px}100%{transform:scale(2.4);opacity:0;border-width:1px}}
 @keyframes bob{50%{transform:translate(-50%,-6px)}}
@@ -258,6 +260,7 @@ footer p{color:var(--soft)}
   </div>
   <button id="seal" aria-label="Tap the seal to open the invitation"><span class="ring"></span><span class="ring"></span></button>
   <button id="skip" type="button">Skip</button>
+  <button id="gcue" class="scrollcue" type="button">Scroll</button>
   <p class="hint">Tap the seal to open</p>
 </div>
 <audio id="song" src="song-v5.mp3" loop preload="auto"></audio>
@@ -364,7 +367,7 @@ footer p{color:var(--soft)}
       <div class="mono">A&amp;D</div>
       <p class="script" style="font-size:30px">Abhay &amp; Disha</p>
       <p>24 – 26 January 2027</p>
-      <p style="margin-top:10px;font-style:italic">With love and blessings,<br>The Dalal Family</p>
+      <p style="margin-top:10px;font-style:italic">With love and blessings,<br>Dalal Family</p>
     </footer>
   </div>
 </main>
@@ -490,6 +493,10 @@ function openGate(){
 seal.addEventListener("click",openGate);
 stage.addEventListener("click",openGate);
 vid.addEventListener("ended",finish);
+vid.addEventListener("timeupdate",()=>{ if(vid.currentTime>=9.3) gate.classList.add("cue") });
+document.getElementById("gcue").addEventListener("click",e=>{e.stopPropagation(); finish()});
+const cueGo=()=>{ if(gate.classList.contains("cue")) finish() };
+gate.addEventListener("wheel",cueGo,{passive:true}); gate.addEventListener("touchmove",cueGo,{passive:true});
 vid.addEventListener("error",()=>{ if(gate.classList.contains("tapped")) finish() });
 document.getElementById("skip").addEventListener("click",e=>{e.stopPropagation(); finish()});
 
